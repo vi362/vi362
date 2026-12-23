@@ -1,113 +1,77 @@
-# 👋 Hi, I'm Vinay Kumar Mahto
+# 💫 About Me:
 
-### Java Backend Developer | CSE Graduate
+I am a Computer Science graduate passionate about building practical software and solving problems through code. My primary focus is **Java Backend Development**, where I am strengthening my Core Java fundamentals and learning to develop reliable backend applications. I am continuously improving my programming, problem-solving, and software development skills while exploring backend technologies.
 
-I am a Computer Science graduate focused on Java Backend Development. I enjoy understanding how backend systems work, designing APIs, working with databases, and building practical software solutions.
+## 🌐 Socials:
 
-Currently strengthening my Core Java fundamentals and progressing towards Spring Boot, REST API development, database integration, and scalable backend architecture.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinay-kumar-546a35253/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kvinay7221@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/vi362)
 
----
-
-## 🌐 Connect With Me
-
-
-\
-
-
----
-
-## 💻 Java Backend Tech Stack
+## 💻 Tech Stack:
 
 ### Programming Language
-
-
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ### Backend Development
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![Spring Framework](https://img.shields.io/badge/Spring_Framework-6DB33F?style=for-the-badge&logo=spring&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
 
+### Database
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![JDBC](https://img.shields.io/badge/JDBC-007396?style=for-the-badge&logo=java&logoColor=white)
 
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 
-\
+## 📚 Currently Learning:
 
-
-### Database & Persistence
-
-\
-
-
-### Tools & Development Environment
-
-
-
-\
-
-
----
-
-## 📚 Core Concepts
-
-- Object-Oriented Programming (OOP)
-- Classes, Objects and Constructors
-- Inheritance, Polymorphism and Abstraction
-- Exception Handling
-- Collections Framework
-- Generics and Java Streams
-- Multithreading and Concurrency
+- Core Java and Object-Oriented Programming
+- Classes, Objects, Constructors and Inheritance
+- Polymorphism, Abstraction and Encapsulation
+- Exception Handling and Collections Framework
+- Generics, Streams and Multithreading
 - Data Structures and Algorithms
-- REST API Design
-- Database Connectivity
+- JDBC and Database Connectivity
+- Spring Boot and REST API Development
+- Hibernate and JPA
+
+## 🚀 Backend Development Goals:
+
+- Build RESTful backend applications using Java.
+- Learn Spring Boot and Spring ecosystem.
+- Implement authentication and authorization.
+- Understand database design and integration.
+- Apply SOLID principles and clean code practices.
+- Learn unit testing and API documentation.
+- Explore Microservices, Docker and System Design.
+
+## 📊 GitHub Stats:
+
+![](https://github-readme-stats.vercel.app/api?username=vi362&theme=dark&hide_border=false&include_all_commits=false&count_private=false&show_icons=true)
+
+![](https://nirzak-streak-stats.vercel.app/?user=vi362&theme=dark&hide_border=false)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=vi362&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+## 🏆 GitHub Trophies
+
+![](https://github-profile-trophy.vercel.app/?username=vi362&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+### 🔝 Top Contributed Repo
+
+![](https://github-contributor-stats.vercel.app/api?username=vi362&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
 
-## 🚀 Current Learning Journey
+## 🎯 Career Goal
 
-| Area                | Focus                                   |
-| ------------------- | --------------------------------------- |
-| Core Java           | Language fundamentals, OOP, Collections |
-| Advanced Java       | JDBC, Streams, Multithreading           |
-| Spring Boot         | REST APIs, Dependency Injection         |
-| Hibernate / JPA     | ORM and database persistence            |
-| Database            | MySQL, relational database concepts     |
-| Backend Engineering | Authentication, testing, API design     |
-| Advanced Backend    | Microservices, Docker, System Design    |
+My goal is to become a skilled Java Backend Developer by building real-world applications, strengthening my problem-solving abilities, and learning how to design reliable and scalable backend systems.
+
+**Keep Learning. Keep Building. Keep Improving.**
 
 ---
 
-## 🛠️ Backend Projects
+<p align="center">
+  <i>Thanks for visiting my GitHub profile!</i>
+</p>
 
-My goal is to build backend applications that demonstrate practical engineering skills.
-
-Projects will focus on:
-
-- RESTful API development
-- Authentication and authorization
-- Database design and integration
-- Exception handling and validation
-- Clean architecture and SOLID principles
-- Testing and API documentation
-- Scalable backend architecture
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=vi362&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=vi362\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" height="165" />   \<img src="[https://nirzak-streak-stats.vercel.app/?user=vi362&theme=github-dark-blue&hide_border=true](https://nirzak-streak-stats.vercel.app/?user=vi362\&theme=github-dark-blue\&hide_border=true)" height="165" /> \</p>
-
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=vi362&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=vi362\&theme=github-compact\&hide_border=true)" width="100%" /> \</p>
-
----
-
-## 🎯 My Goal
-
-To become a skilled Java Backend Developer by building reliable, maintainable, and scalable backend applications while continuously improving my problem-solving and software engineering skills.
-
-**Learn. Build. Debug. Improve.**
-
----
-
-\<p align="center">
-&#x20; \<i>Thanks for visiting my GitHub profile!\</i>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=vi362&label=Profile%20Views&color=2ea44f&style=flat](https://komarev.com/ghpvc/?username=vi362\&label=Profile%20Views\&color=2ea44f\&style=flat)" alt="Profile views" />
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vi362&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
