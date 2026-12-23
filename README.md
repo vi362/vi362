@@ -1,24 +1,113 @@
-# 💫 About Me:
-I am a final-year college student passionate about learning, building, and improving through code. I enjoy exploring new technologies and developing practical projects that strengthen my problem-solving skills. I focus on writing clean, efficient code and continuously expanding my knowledge as I prepare to start my professional journey.
+# 👋 Hi, I'm Vinay Kumar Mahto
 
+### Java Backend Developer | CSE Graduate
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinay-kumar-546a35253/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kvinay7221@gmail.com) 
+I am a Computer Science graduate focused on Java Backend Development. I enjoy understanding how backend systems work, designing APIs, working with databases, and building practical software solutions.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=vi362&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=vi362&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=vi362&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=vi362&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=vi362&limit=5&theme=dark&combine_all_yearly_contributions=true)
+Currently strengthening my Core Java fundamentals and progressing towards Spring Boot, REST API development, database integration, and scalable backend architecture.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=vi362&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🌐 Connect With Me
+
+
+\
+
+
+---
+
+## 💻 Java Backend Tech Stack
+
+### Programming Language
+
+
+
+### Backend Development
+
+
+
+\
+
+
+### Database & Persistence
+
+\
+
+
+### Tools & Development Environment
+
+
+
+\
+
+
+---
+
+## 📚 Core Concepts
+
+- Object-Oriented Programming (OOP)
+- Classes, Objects and Constructors
+- Inheritance, Polymorphism and Abstraction
+- Exception Handling
+- Collections Framework
+- Generics and Java Streams
+- Multithreading and Concurrency
+- Data Structures and Algorithms
+- REST API Design
+- Database Connectivity
+
+---
+
+## 🚀 Current Learning Journey
+
+| Area                | Focus                                   |
+| ------------------- | --------------------------------------- |
+| Core Java           | Language fundamentals, OOP, Collections |
+| Advanced Java       | JDBC, Streams, Multithreading           |
+| Spring Boot         | REST APIs, Dependency Injection         |
+| Hibernate / JPA     | ORM and database persistence            |
+| Database            | MySQL, relational database concepts     |
+| Backend Engineering | Authentication, testing, API design     |
+| Advanced Backend    | Microservices, Docker, System Design    |
+
+---
+
+## 🛠️ Backend Projects
+
+My goal is to build backend applications that demonstrate practical engineering skills.
+
+Projects will focus on:
+
+- RESTful API development
+- Authentication and authorization
+- Database design and integration
+- Exception handling and validation
+- Clean architecture and SOLID principles
+- Testing and API documentation
+- Scalable backend architecture
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=vi362&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=vi362\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" height="165" />   \<img src="[https://nirzak-streak-stats.vercel.app/?user=vi362&theme=github-dark-blue&hide_border=true](https://nirzak-streak-stats.vercel.app/?user=vi362\&theme=github-dark-blue\&hide_border=true)" height="165" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=vi362&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=vi362\&theme=github-compact\&hide_border=true)" width="100%" /> \</p>
+
+---
+
+## 🎯 My Goal
+
+To become a skilled Java Backend Developer by building reliable, maintainable, and scalable backend applications while continuously improving my problem-solving and software engineering skills.
+
+**Learn. Build. Debug. Improve.**
+
+---
+
+\<p align="center">
+&#x20; \<i>Thanks for visiting my GitHub profile!\</i>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=vi362&label=Profile%20Views&color=2ea44f&style=flat](https://komarev.com/ghpvc/?username=vi362\&label=Profile%20Views\&color=2ea44f\&style=flat)" alt="Profile views" />
+\</p>
